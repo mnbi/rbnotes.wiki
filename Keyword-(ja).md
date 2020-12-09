@@ -1,0 +1,31 @@
+`list` コマンド(および `pick` コマンド)では引数として以下のキーワードが利用できます。
+
+| keyword | meaning |
+|:---- |:---- |
+| today | 今日、作成したメモ |
+| to | `today` の省略形 |
+| yesterday | 昨日、作成したメモ |
+| ye | `yesterday` の省略形 |
+| this_week | 今週、作成したメモ |
+| tw | `this_week` の省略形 |
+| last_week | 先週、作成したメモ |
+| lw | `last_week` の省略形 |
+
+使用例: (今日、書いたメモの一覧を表示する)
+
+``` shell
+rbnotes list to
+```
+
+`list` コマンドは複数の引数を受け付けるので、キーワードも複数指定することができます。
+例えば、以下のようにして、昨日と先週に書いたメモの一覧を表示できます。
+
+``` shell
+rbnotes list ye lw
+```
+
+通常の時刻印(タイムスタンプ)のパターンと混在させることもできます。
+
+``` shell
+rbnotes list tw 202011
+```
