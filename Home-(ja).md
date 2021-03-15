@@ -9,4 +9,4 @@ rbnotes は一つのリポジトリにメモを書き溜めていくためのシ
 - [設定ファイル](Configuration-File)
 - [`fzf` と組み合わせて使う方法](How-to-work-with-%60fzf%60)
 - [`zsh` と組み合わせて使う方法: 補完を有効にする](How-to-work-with-%60zsh%60)
-- [互換性](Compatibility)
+- [互換性](Compatibility-(ja))
