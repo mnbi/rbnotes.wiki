@@ -15,6 +15,19 @@ while true
 end
 ```
 
+Shell function for `fish`:
+```shell
+function rbnv -d "Run rbnotes show with loop"
+    while :
+        rbnotes list $argv | fzf | rbnotes show
+        read -l -n 1 -p "echo '---- [VIEW] Hit any key to continue (Q to quit):'" key
+        if test "$key" = "q"
+            break
+        end
+    end
+end
+```
+
 Shell function for `zsh`:
 ```shell
 function rbv() {
