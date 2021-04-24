@@ -2,16 +2,20 @@
 
 `list` コマンド(および `pick` コマンド)では引数として以下のキーワードが利用できます。
 
-| keyword | meaning |
-|:---- |:---- |
-| today | 今日、作成したメモ |
-| to | `today` の省略形 |
-| yesterday | 昨日、作成したメモ |
-| ye | `yesterday` の省略形 |
-| this_week | 今週、作成したメモ |
-| tw | `this_week` の省略形 |
-| last_week | 先週、作成したメモ |
-| lw | `last_week` の省略形 |
+| keyword | meaning | version |
+|:---- |:---- |:---- |
+| today | 今日、作成したメモ | |
+| to | `today` の省略形 | |
+| yesterday | 昨日、作成したメモ | |
+| ye | `yesterday` の省略形 | |
+| this_week | 今週、作成したメモ | |
+| tw | `this_week` の省略形 | |
+| last_week | 先週、作成したメモ | |
+| lw | `last_week` の省略形 | |
+| this_month | 今月、作成したメモ | 0.4.12 以降 |
+| tm | `this_month` の省略形 | |
+| last_month | 先月、作成したメモ | 0.4.12 以降 |
+| lm | `last_month` の省略形 | |
 
 使用例: (今日、書いたメモの一覧を表示する)
 
