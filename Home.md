@@ -7,7 +7,7 @@ Rbnotes is a simple utilitty to write a note in the single repository.
 ***
 
 - [Usage](Usage-(ja)) (Japanese only)
-- [Command Help](Help-(ja)) (Japanese only)
+- [Command help](ヘルプ) (Japanese only)
 - [Configuration File](Configuration-File)
 - [How to work with `fzf`](How-to-work-with-%60fzf%60)
 - [How to work with `zsh`](How-to-work-with-%60zsh%60)
