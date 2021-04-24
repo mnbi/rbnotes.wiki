@@ -63,7 +63,7 @@ rbnotes list [OPTIONS] [STAMP_PATTERN|KEYWORD]
 
 オプション以外の引数が指定されなかった場合、引数として `today` キーワードが指定されたときと同じ動作になります。
 
-また、この既定の動作は設定ファイルで `:list_default` 項目にキーワードを指定することで変更できます。
+また、この既定の動作は[設定ファイル](Configuration-File)で `:list_default` 項目にキーワードを指定することで変更できます。
 
 ### 例
 
