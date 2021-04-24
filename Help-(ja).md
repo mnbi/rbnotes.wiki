@@ -6,7 +6,7 @@
 - export
 - help
 - import
-- list
+- [list](Help-List-(ja))
 - pick
 - search
 - show
